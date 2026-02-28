@@ -1,0 +1,22 @@
+Scurt rezumat explicativ pentru diagrama bazei de date 
+
+Relatii one-to-many: 
+
+Admin cu CoffeeShop
+CoffeeShop cu Barista
+Customer cu Order
+Barista cu Order
+CoffeeShop cu Order
+Product cu ProductSize
+Size cu ProductSize
+ProductSize cu OrderItem
+Order cu OrderItem
+OrderItem cu OrderItemExtra
+Extra cu OrderItemExtra
+
+
+Relatii many to many
+OrderItem si Extra au o relatie many to many, rezolvata prin tabela intermediara OrderItemExtra.
+
+Un OrderItem poate avea mai multe Extra
+Un Extra poate fi adăugat la mai multe OrderItem-uri
