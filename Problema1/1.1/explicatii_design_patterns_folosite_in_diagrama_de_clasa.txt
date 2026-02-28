@@ -1,0 +1,9 @@
+Design Pattern-uri folosite:
+
+Singleton - am tratat CoffeeShopChain ca un obiect global, pentru a exista o singura instanta care gestioneaza lista de magazine 
+
+Strategy - am folosit strategy pentru calculul punctelor de loialitate
+Factory - am folosit factory pentru a facilita crearea unor noi tipuri de bauturi 
+Observer - pentru a facilita trimiterea notificarilor ( despre comanda, despre punctele de loialitate)
+Decorator - pentru gestionarea diverselor tipuri de extra, si posibilitatea de a adauga mai multe extras unei bauturi 
+
